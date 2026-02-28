@@ -1,5 +1,6 @@
 const { google } = require("googleapis");
 const path = require("path");
+require("dotenv").config({ path: "./config/config.env" });
 
 // const auth = new google.auth.GoogleAuth({
 //   keyFile: path.join(
